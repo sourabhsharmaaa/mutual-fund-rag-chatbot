@@ -1,155 +1,155 @@
 {
-  "run_at": "2026-12-07T21:25:09.767145+05:30",
+  "run_at": "2026-12-08T21:18:05.550209+05:30",
   "entries": [
     {
       "id": 5,
       "url": "https://amc.ppfas.com/schemes/parag-parikh-flexi-cap-fund/",
       "description": "PPFAS — PPFCF official scheme page",
       "status": "ok",
-      "elapsed_ms": 20883.269183999913,
+      "elapsed_ms": 12832.541992000017,
       "field_count": 4,
       "error": null,
-      "scraped_at": "2026-12-07T21:23:33.835266+05:30"
+      "scraped_at": "2026-12-08T21:16:31.359414+05:30"
     },
     {
       "id": 6,
       "url": "https://amc.ppfas.com/schemes/parag-parikh-tax-saver-fund/",
       "description": "PPFAS — PPTSF official scheme page",
       "status": "error",
-      "elapsed_ms": 3072.0458819999976,
+      "elapsed_ms": 3229.185861000019,
       "field_count": 0,
       "error": "HTTP 403",
-      "scraped_at": "2026-12-07T21:23:38.947560+05:30"
+      "scraped_at": "2026-12-08T21:16:36.623000+05:30"
     },
     {
       "id": 7,
       "url": "https://amc.ppfas.com/schemes/parag-parikh-conservative-hybrid-fund/",
       "description": "PPFAS — PPCHF official scheme page",
       "status": "ok",
-      "elapsed_ms": 11555.615321000005,
+      "elapsed_ms": 11550.410250999988,
       "field_count": 4,
       "error": null,
-      "scraped_at": "2026-12-07T21:23:52.546589+05:30"
+      "scraped_at": "2026-12-08T21:16:50.213472+05:30"
     },
     {
       "id": 8,
       "url": "https://amc.ppfas.com/schemes/parag-parikh-liquid-fund/",
       "description": "PPFAS — PPLF official scheme page",
       "status": "ok",
-      "elapsed_ms": 11592.152296999984,
+      "elapsed_ms": 11287.886555000001,
       "field_count": 5,
       "error": null,
-      "scraped_at": "2026-12-07T21:24:06.184663+05:30"
+      "scraped_at": "2026-12-08T21:17:03.705976+05:30"
     },
     {
       "id": 1,
       "url": "https://www.indmoney.com/mutual-funds/parag-parikh-flexi-cap-direct-growth-3229",
       "description": "IndMoney — PPFCF scheme page",
       "status": "error",
-      "elapsed_ms": 2541.0537610000574,
+      "elapsed_ms": 2457.061555000024,
       "field_count": 0,
       "error": "HTTP 403",
-      "scraped_at": "2026-12-07T21:24:10.777503+05:30"
+      "scraped_at": "2026-12-08T21:17:08.207529+05:30"
     },
     {
       "id": 2,
       "url": "https://www.indmoney.com/mutual-funds/parag-parikh-tax-saver-fund-direct-growth-1002345",
       "description": "IndMoney — PPTSF scheme page",
       "status": "error",
-      "elapsed_ms": 2490.9972609999613,
+      "elapsed_ms": 2418.2968299999743,
       "field_count": 0,
       "error": "HTTP 403",
-      "scraped_at": "2026-12-07T21:24:15.315656+05:30"
+      "scraped_at": "2026-12-08T21:17:12.664899+05:30"
     },
     {
       "id": 3,
       "url": "https://www.indmoney.com/mutual-funds/parag-parikh-conservative-hybrid-fund-direct-growth-1006619",
       "description": "IndMoney — PPCHF scheme page",
       "status": "error",
-      "elapsed_ms": 2503.622008999969,
+      "elapsed_ms": 2386.527832000013,
       "field_count": 0,
       "error": "HTTP 403",
-      "scraped_at": "2026-12-07T21:24:19.863446+05:30"
+      "scraped_at": "2026-12-08T21:17:17.108921+05:30"
     },
     {
       "id": 4,
       "url": "https://www.indmoney.com/mutual-funds/parag-parikh-liquid-fund-direct-growth-3180",
       "description": "IndMoney — PPLF scheme page",
       "status": "error",
-      "elapsed_ms": 2499.7466570000597,
+      "elapsed_ms": 2461.7029590000075,
       "field_count": 0,
       "error": "HTTP 403",
-      "scraped_at": "2026-12-07T21:24:24.419739+05:30"
+      "scraped_at": "2026-12-08T21:17:21.618003+05:30"
     },
     {
       "id": 9,
       "url": "https://amc.ppfas.com/faqs/scheme-specific-faqs/index.php",
       "description": "PPFAS — Scheme-specific FAQs (all schemes, incl. statement download)",
       "status": "ok",
-      "elapsed_ms": 4230.103837999991,
+      "elapsed_ms": 3696.3788339999724,
       "field_count": 4,
       "error": null,
-      "scraped_at": "2026-12-07T21:24:30.691198+05:30"
+      "scraped_at": "2026-12-08T21:17:27.349704+05:30"
     },
     {
       "id": 10,
       "url": "https://amc.ppfas.com/downloads/kim-sid-and-sai/",
       "description": "PPFAS — SID/KIM document download page",
       "status": "ok",
-      "elapsed_ms": 4513.1750169999805,
+      "elapsed_ms": 3509.681403000002,
       "field_count": 2,
       "error": null,
-      "scraped_at": "2026-12-07T21:24:37.252157+05:30"
+      "scraped_at": "2026-12-08T21:17:32.897144+05:30"
     },
     {
       "id": 11,
       "url": "https://www.amfiindia.com/online-center/download-cas",
       "description": "AMFI — Download CAS (CAMS / KFintech / MFCentral procedure)",
       "status": "ok",
-      "elapsed_ms": 4416.3122950000115,
+      "elapsed_ms": 4342.720573999997,
       "field_count": 5,
       "error": null,
-      "scraped_at": "2026-12-07T21:24:43.711306+05:30"
+      "scraped_at": "2026-12-08T21:17:39.275976+05:30"
     },
     {
       "id": 12,
       "url": "https://www.amfiindia.com/online-center/risk-o-meter",
       "description": "AMFI — Risk-o-Meter definitions",
       "status": "ok",
-      "elapsed_ms": 3916.2462340000275,
+      "elapsed_ms": 4083.849426000029,
       "field_count": 4,
       "error": null,
-      "scraped_at": "2026-12-07T21:24:49.669807+05:30"
+      "scraped_at": "2026-12-08T21:17:45.392988+05:30"
     },
     {
       "id": 13,
       "url": "https://www.indmoney.com/mutual-funds/amc/parag-parikh-mutual-fund",
       "description": "IndMoney — PPFAS AMC overview page",
       "status": "error",
-      "elapsed_ms": 2473.714498999925,
+      "elapsed_ms": 2393.7598260000073,
       "field_count": 0,
       "error": "HTTP 403",
-      "scraped_at": "2026-12-07T21:24:54.192216+05:30"
+      "scraped_at": "2026-12-08T21:17:49.826685+05:30"
     },
     {
       "id": 14,
       "url": "https://www.indmoney.com/articles/mutual-fund-taxation",
       "description": "IndMoney — Mutual Fund taxation article",
       "status": "error",
-      "elapsed_ms": 2494.2553520000956,
+      "elapsed_ms": 2708.343173000003,
       "field_count": 0,
       "error": "HTTP 403",
-      "scraped_at": "2026-12-07T21:24:58.736253+05:30"
+      "scraped_at": "2026-12-08T21:17:54.584651+05:30"
     },
     {
       "id": 15,
       "url": "https://www.amfiindia.com/investor/knowledge-center-info?zoneName=expenseRatio",
       "description": "AMFI — Expense Ratio / TER regulation definitions",
       "status": "ok",
-      "elapsed_ms": 4115.598008999996,
+      "elapsed_ms": 3942.936008999993,
       "field_count": 4,
       "error": null,
-      "scraped_at": "2026-12-07T21:25:04.898102+05:30"
+      "scraped_at": "2026-12-08T21:18:00.567569+05:30"
     }
   ]
 }
