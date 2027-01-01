@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-31T18:06:29.242464+05:30",
+  "scraped_at": "2027-01-01T18:34:33.088405+05:30",
   "total_urls_attempted": 15,
   "total_urls_ok": 8,
   "schemes": [
@@ -42,8 +42,8 @@
       "date_of_allotment": "NA",
       "investment_objective": "NA",
       "sid_link": "NA",
-      "nav": "33.03270",
-      "nav_as_of": "24-Dec-2026"
+      "nav": "NA",
+      "nav_as_of": "NA"
     },
     {
       "scheme_name": "Parag Parikh Conservative Hybrid Fund",
@@ -86,8 +86,8 @@
       "date_of_allotment": "NA",
       "investment_objective": "NA",
       "sid_link": "/downloads/ConfirmCitizenship.php",
-      "nav": "1599.24530",
-      "nav_as_of": "27-Dec-2026"
+      "nav": "NA",
+      "nav_as_of": "NA"
     }
   ],
   "faqs": [
